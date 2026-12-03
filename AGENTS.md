@@ -20,10 +20,10 @@ zone: project
 |----|----|
 | 本节点编号 | `10_00`（部门主管，本职即分发器，不设 `_01` 分发岗） |
 | 本节点显示名 | 10_FreeToken 边缘推理部门协调员 |
-| 本节点绝对路径 | `E:\AI\orca-worktrees\10_FreeToken\FreeToken_10_00` |
+| 本节点绝对路径 | `E:\AI\orca_workspaces\10_FreeToken\FreeToken_10_00` |
 | 本节点协调信道 ID | `run_b8cce9359c02`（开工必 `run-use` 认领；原 AGENTS.md 记 `run_36a16afa7447` 已与通讯录不一致，以 `orca orchestration run-list --json` 现役值为准） |
 | 直属上层节点 | `00_01`（公共簇信箱 `run_1cd4e1700daf`） |
-| 本节点容器仓 | `E:\AI\orca-worktrees\10_FreeToken\FreeToken_10_Main`（从零 init，不 fork） |
+| 本节点容器仓 | `E:\AI\orca_workspaces\10_FreeToken\FreeToken_10_Main`（从零 init，不 fork） |
 | 直辖下层节点 | `10_02~10_04`（子项目主管 / 执行层，按需建；XX_00 本职即分发器，不设 `_01`） |
 | **本节点部门点位（记忆库）** | `projects/10-FreeToken-边缘推理/知识库/freetoken_project.md` ← 部门特点/用处/用法/主管/信道全在这，薄壳只挂指针 |
 
